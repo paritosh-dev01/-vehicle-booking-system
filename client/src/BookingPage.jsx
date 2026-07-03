@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import API from "./api";
 
 function App() {
@@ -60,6 +61,22 @@ const filteredVehicles = vehicles.filter((v) => {
       <h1 style={{ textAlign: "center", marginBottom: "20px" }}>
   🚗 Vehicle Booking System
 </h1>
+<div style={{ textAlign: "center", marginBottom: "20px" }}>
+  <Link to="/login">
+    <button
+      style={{
+        padding: "10px 20px",
+        backgroundColor: "#007bff",
+        color: "white",
+        border: "none",
+        borderRadius: "5px",
+        cursor: "pointer",
+      }}
+    >
+      🔐 Admin Login
+    </button>
+  </Link>
+</div>
 
       {/* NAME INPUT */}
       <input
