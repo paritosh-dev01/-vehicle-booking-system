@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000",
+  baseURL: "https://vehicle-booking-system-cdxw.onrender.com",
 });
 
 API.interceptors.request.use((config) => {
