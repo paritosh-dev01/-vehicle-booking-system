@@ -83,7 +83,11 @@ const filteredVehicles = vehicles.filter((v) => {
         placeholder="Enter Your Name"
         value={customerName}
         onChange={(e) => setCustomerName(e.target.value)}
-        style={{ padding: "8px", marginBottom: "10px" }}
+        style={{
+  padding: "12px",
+  marginBottom: "10px",
+  fontSize: "16px",
+}}
       />
 
       {message && (
@@ -116,19 +120,20 @@ const filteredVehicles = vehicles.filter((v) => {
   value={search}
   onChange={(e) => setSearch(e.target.value)}
   style={{
-    padding: "8px",
-    marginBottom: "10px",
-    marginLeft: "10px",
-  }}
+  marginLeft: "10px",
+  padding: "12px 20px",
+  fontSize: "16px",
+}}
 />
 <select
   value={filterType}
   onChange={(e) => setFilterType(e.target.value)}
   style={{
-    padding: "8px",
-    marginLeft: "10px",
-    marginBottom: "10px",
-  }}
+  padding: "12px",
+  marginBottom: "10px",
+  marginLeft: "10px",
+  fontSize: "16px",
+}}
 >
   <option value="All">All</option>
   <option value="Car">Car</option>
@@ -167,15 +172,23 @@ const filteredVehicles = vehicles.filter((v) => {
         filteredVehicles.map((v) => (
           <div
   style={{
-    border: "1px solid #ddd",
-    padding: "15px",
-    margin: "10px",
-    borderRadius: "10px",
-    boxShadow: "0 2px 8px rgba(0,0,0,0.1)",
-    backgroundColor: "#fff",
+  border: "1px solid #e5e5e5",
+  padding: "25px",
+  margin: "20px auto",
+  borderRadius: "15px",
+  boxShadow: "0 5px 15px rgba(0,0,0,0.12)",
+  backgroundColor: "#fff",
+  maxWidth: "700px",
+  textAlign: "center",
+}}
+>
+            <h3
+  style={{
+    color: "#1976d2",
+    fontSize: "30px",
+    marginBottom: "15px",
   }}
 >
-            <h3 style={{ color: "#1976d2" }}>
   {v.name}
 </h3>
             <p>Type: {v.type}</p>
@@ -187,7 +200,9 @@ const filteredVehicles = vehicles.filter((v) => {
   style={{
     backgroundColor: v.available ? "green" : "gray",
     color: "white",
-    padding: "8px 12px",
+    padding: "12px 22px",
+    fontSize: "16px",
+    fontWeight: "bold",
     border: "none",
     borderRadius: "5px",
     cursor: v.available ? "pointer" : "not-allowed",
